@@ -1,0 +1,14 @@
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Мусор операционной системы / редактора
+.DS_Store
+.vscode/
+.idea/
