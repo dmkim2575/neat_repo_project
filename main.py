@@ -8,13 +8,13 @@ api_key = os.getenv("API_KEY")
 
 
 def app(api_key, app_name="Untitled"):
-    if api_key=='' or api_key == "None":
+    if api_key=='' or api_key == None:
         print('Configuration error: API_KEY is missing or empty.')
     else:
         print(f'API_KEY for "{app_name}" loaded: True')
 
 
-if app_name == "None" or app_name == '' or app_name.isspace():
+if app_name == None or app_name == '' or app_name.isspace():
     app(api_key)
 else:
     app(api_key, app_name)
