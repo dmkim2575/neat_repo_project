@@ -1,4 +1,4 @@
-import os
+import os, string
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -14,10 +14,11 @@ def app(api_key, app_name="Untitled"):
         print(f'API_KEY for "{app_name}" loaded: True')
 
 
-if app_name == None or app_name == '':
-    app(api_key)
-elif isinstance(app_name, str):
-    if app_name.isspace():
+if isinstance(app_name, str):
+    if app_name == '' or app_name.isspace():
         app(api_key)
+    else:
+        app(api_key, app_name)
 else:
-    app(api_key, app_name)
+    app(api_key)
+
